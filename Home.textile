@@ -32,4 +32,6 @@ Enter this value for the "**Imgur Client ID**" in the **Tautulli Settings** > **
 
 * If by some chance your RSS/XML gets corrupt.. Just delete the XML file and let the script create a new one.
 
+* If you XML File doesn't create itself, check your loaction and if you have permissions.
+
 * I've only tested this script in an Ubuntu Server enviroment. It should be compatible with most linux distros.
