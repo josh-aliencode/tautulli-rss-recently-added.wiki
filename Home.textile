@@ -14,8 +14,7 @@ Set **Script Timeout** to *0* & Write a **Description**.
 Click the **Triggers** tab, choose **Recently Added**.
 Click the **Arguments** tab, choose **Recently Added** and add this line:
 
-__<movie>{filename} {media_type!c} {title} {year} {rating} {poster_url} {imdb_url} {summary} {genres} {actors} {directors} {plex_url} {tagline}</movie><episode>{filename} {media_type!c} {title} {season_num00} {episode_num00} {poster_url} {imdb_url} {summary} {genres} {actors} {directors} {plex_url} {tagline}</episode>
-__
+__<movie>{filename} {media_type!c} {title} {year} {rating} {poster_url} {imdb_url} {summary} {genres} {actors} {directors} {plex_url} {tagline}</movie><episode>{filename} {media_type!c} {title} {season_num00} {episode_num00} {poster_url} {imdb_url} {summary} {genres} {actors} {directors} {plex_url} {tagline}</episode>__
 
 
 If you want **Images** in your RSS...
