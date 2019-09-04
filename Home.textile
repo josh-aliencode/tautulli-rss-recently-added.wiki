@@ -30,8 +30,8 @@ Enter this value for the "**Imgur Client ID**" in the **Tautulli Settings** > **
 
 * Only Movies and Episodes will be put into the feed. Deleted items in your PLEX library will remain in the feed.
 
-* If by some chance your RSS/XML gets corrupt.. Just delete the XML file and let the script create a new one.
+* If your XML File doesn't create itself, check your location and see if you have permissions.
 
-* If your XML File doesn't create itself, check your location and if you have permissions.
+* If by some chance your RSS/XML gets corrupt.. Just delete the XML file and let the script create a new one.
 
 * I've only tested this script in an Ubuntu Server enviroment. It should be compatible with most linux distros.
