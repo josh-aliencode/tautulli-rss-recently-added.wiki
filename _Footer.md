@@ -1,9 +1,13 @@
-Created by: Josh McIntyre |  joshlee[at]hotmail.ca
+Created by: Josh McIntyre
 
 ***
 
-Facebook: "https://www.facebook.com/joshua.lee.mcintyre":https://www.facebook.com/joshua.lee.mcintyre
+Email: joshlee[at]hotmail.ca
 
 ***
 
-Twitter: "https://twitter.com/excidius":https://twitter.com/excidius
+Facebook: https://www.facebook.com/joshua.lee.mcintyre
+
+***
+
+Twitter: https://twitter.com/excidius
